@@ -6,7 +6,7 @@ A community research library maintained by [RM-ReactorHunt](https://github.com/R
 
 ## Browse
 
-The intended GitHub Pages URL is https://rm-reactorhunt.github.io/one-shot/ after Pages deployment. Search by rule ID, name, description, query, category, severity, and source-provided MITRE ATT&CK technique. Open any entry to copy its S1QL query or download its JSON.
+Browse the catalog at https://rm-reactorhunt.github.io/SentinelOne-one-shot/. Search by rule ID, name, description, query, category, severity, and source-provided MITRE ATT&CK technique. Open any entry to copy its S1QL query or download its JSON.
 
 ## Batch 01 (v1.0.0)
 
@@ -35,7 +35,7 @@ From this folder run `python3 -m http.server 8080` and open http://localhost:808
 
 ## GitHub Pages deployment
 
-Create the repository as `RM-ReactorHunt/one-shot`, upload the contents of this directory preserving paths, and select **Settings → Pages → Deploy from a branch → main → /(root)**. Save and wait for the Pages deployment. All files in a public repository are visible. Do not commit the source workbook.
+Create the repository as `RM-ReactorHunt/SentinelOne-one-shot`, upload the contents of this directory preserving paths, and select **Settings → Pages → Deploy from a branch → main → /(root)**. Save and wait for the Pages deployment. All files in a public repository are visible. Do not commit the source workbook.
 
 ## Contributing
 
