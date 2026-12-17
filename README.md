@@ -4,6 +4,8 @@
 
 A community research library maintained by [RM-ReactorHunt](https://github.com/RM-ReactorHunt). Original development: NeverOff Technology Threat Detection Engineering Division.
 
+![SentinelOne STAR Custom Rules — S1QL Detection Engineering & Threat Hunting](star-custom-rules-s1ql.webp)
+
 ## Browse
 
 Browse the catalog at https://rm-reactorhunt.github.io/SentinelOne-one-shot/. Search by rule ID, name, description, query, category, severity, and source-provided MITRE ATT&CK technique. Open any entry to copy its S1QL query or download its JSON.
