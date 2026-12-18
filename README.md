@@ -1,6 +1,6 @@
 # One Shot
 
-**Behavior-Based Detection Rules — SentinelOne STAR Custom Rules**
+**Behavior-Based Detection Rules — SentinelOne STAR Custom Rules & Power Query for Hunting**
 
 A community research library maintained by [RM-ReactorHunt](https://github.com/RM-ReactorHunt). Original development: NeverOff Technology Threat Detection Engineering Division.
 
@@ -8,9 +8,9 @@ A community research library maintained by [RM-ReactorHunt](https://github.com/R
 
 ## Browse
 
-Browse the catalog at https://rm-reactorhunt.github.io/SentinelOne-one-shot/. Search by rule ID, name, description, query, category, severity, and source-provided MITRE ATT&CK technique. Open any entry to copy its S1QL query or download its JSON.
+Browse the catalog at https://rm-reactorhunt.github.io/SentinelOne-one-shot/. Search by entry ID, name, description, query, category, severity, and source-provided MITRE ATT&CK technique. Open any entry to copy its S1QL query or download its JSON. The Power Query chapter contains analyst-driven, on-demand searches for AI SIEM / Singularity Data Lake rather than active STAR rules.
 
-## Batch 01 (v1.0.0)
+## Current release — v1.1.0 (18 December 2026)
 
 | Research chapter | Entries |
 | --- | ---: |
@@ -19,11 +19,19 @@ Browse the catalog at https://rm-reactorhunt.github.io/SentinelOne-one-shot/. Se
 | Application Control | 30 |
 | Network Monitoring | 24 |
 | User Behavior | 38 |
-| **Total** | **433** |
+| Power Query for Hunting | 106 |
+| **Total** | **539** |
 
-There are 433 distinct rule IDs and 431 exact distinct original query strings; repeated queries are retained for traceability. The original source marks 354 High, 57 Medium, and 22 Low. The 316 Exploit & Payload entries carry source-provided ATT&CK mappings (123 distinct technique or sub-technique IDs across the batch); missing mappings were not fabricated.
+Batch 01 retains 433 distinct STAR rule IDs and 431 exact distinct original query strings; repeated queries are retained for traceability. The original source marks 354 High, 57 Medium, and 22 Low. The 316 Exploit & Payload entries carry source-provided ATT&CK mappings (123 distinct technique or sub-technique IDs across the batch); missing mappings were not fabricated.
 
-The site publishes selected catalog fields from the supplied Batch 01 workbook, not the full workbook, operational action policy, private introduction, staff credentials, or scope notes. Source ID, name, description, query, severity, category, mapping and source row are retained. Line breaks outside quoted strings are replaced with spaces where safe; original text is available for altered entries. Entries that cannot safely be normalized retain original formatting.
+The site publishes selected catalog fields from the supplied Batch 01 workbook, not the full workbook, operational action policy, private introduction, staff credentials, or scope notes. Source ID, name, description, query, severity, category, mapping and source row are retained. Line breaks outside quoted strings are replaced with spaces where safe; entries that cannot safely be normalized retain original formatting. The QH chapter preserves supplied hunting hypotheses, categories and query text, separates the two examples in QH-09, and flags QH-04–QH-08 for syntax review. No severity or ATT&CK mapping is inferred for hunting entries.
+
+## What’s new
+
+- Added 106 on-demand hunting queries for baselining, anomaly discovery, incident scoping and detection validation.
+- Added Maintenance with dated release history and Exclusion with illustrative S1QL filters and AI-agent tuning guidance.
+- Corrected the title/description of UB-W03 and UB-W04 without changing their detection logic.
+- Simplified the detail view and added white NeverOff Technology footer branding.
 
 ## Safety and validation
 
